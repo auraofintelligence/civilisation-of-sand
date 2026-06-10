@@ -99,6 +99,8 @@ STANDARD_PAGES = [
         "title": "Choose your doorway",
         "description": "Gentle entry paths into the Civilisation of Sand story, quest and builder ecosystem.",
         "lede": "No one has to buy the whole vision. Start with the doorway that matches your curiosity, then leave with one small useful next step.",
+        "hero_image": "assets/img/heroes/start-hero.webp",
+        "hero_alt": "A coastal and subterranean threshold with warm pathways into learning, making, mapping, care, storytelling and review rooms",
         "actions": [("Play a quest", "story-quests.html"), ("Open a builder", "builders/index.html")],
         "sections": [
             {
