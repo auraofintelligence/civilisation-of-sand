@@ -85,6 +85,7 @@ SEQUENCE = [
     ("ecosystem-links", "ecosystem-links.html", "Ecosystem Links"),
     ("boundaries", "boundaries.html", "Boundaries"),
     ("sources", "sources.html", "Sources"),
+    ("site-map", "site-map.html", "Site Map"),
 ]
 
 
@@ -1285,6 +1286,70 @@ def render_standard_page(page):
     return "\n".join(body)
 
 
+def page_description(slug, label):
+    if slug == "index":
+        return TAGLINE
+    if slug == "builders":
+        return "Directory of Markdown builders for quests, scenarios, material passports, risk boundaries and handoff notes."
+    if slug == "site-map":
+        return "A public index of every site page, builder page and outbound auraofintelligence project link."
+    page = next((item for item in STANDARD_PAGES if item["slug"] == slug), None)
+    if page:
+        return page.get("description", label)
+    return label
+
+
+def aura_link_role(url):
+    prefix = "https://auraofintelligence.github.io/"
+    if not url.startswith(prefix):
+        return "External link"
+    target = url[len(prefix):].strip("/")
+    if not target:
+        return "auraofintelligence.github.io"
+    parts = target.split("/", 1)
+    repo = parts[0]
+    path = f"/{parts[1]}" if len(parts) > 1 else "/"
+    if path == "/":
+        return f"{repo} repo home"
+    return f"{repo}{path}"
+
+
+def site_map_page_data():
+    page_rows = [(label, page_description(slug, label), href) for slug, href, label in SEQUENCE]
+    builder_rows = [("Builder directory", "All public Markdown builders in one place.", "builders/index.html")]
+    builder_rows.extend((builder["title"], builder["purpose"], f"builders/{builder['id']}.html") for builder in BUILDERS)
+    outbound_rows = [(name, aura_link_role(url), url) for name, url in PUBLIC_LINKS.items()]
+    return {
+        "slug": "site-map",
+        "file": "site-map.html",
+        "title": "Site map",
+        "description": "A public index of Civilisation of Sand pages, builder pages and outbound auraofintelligence project links.",
+        "lede": "One place to find every public page in this site, every builder page, and every outbound auraofintelligence project bridge used by the Civilisation of Sand.",
+        "actions": [("Open builders", "builders/index.html"), ("Open ecosystem map", "ecosystem-links.html")],
+        "sections": [
+            {
+                "title": "Public pages.",
+                "body": "The main reading path, including the sitemap itself, in sequence order.",
+                "table": page_rows,
+            },
+            {
+                "title": "Builder pages.",
+                "body": "Interactive pages that create public-safe Markdown handoffs in the browser.",
+                "table": builder_rows,
+            },
+            {
+                "title": "Outbound auraofintelligence links.",
+                "body": "External project bridges this site points to instead of duplicating another repo's job.",
+                "table": outbound_rows,
+            },
+        ],
+    }
+
+
+def render_site_map():
+    return render_standard_page(site_map_page_data())
+
+
 def render_home():
     actions = [("Choose your doorway", "start.html"), ("Open the builders", "builders/index.html")]
     body = [html_head("Home", TAGLINE, "index.html")]
@@ -2338,6 +2403,7 @@ function renderFooter() {{
       </div>
       <div class="footer-links">
         <a href="${{withPrefix('ecosystem-links.html')}}">Ecosystem links</a>
+        <a href="${{withPrefix('site-map.html')}}">Site map</a>
         <a href="${{withPrefix('boundaries.html')}}">Boundaries</a>
         <a href="${{withPrefix('sources.html')}}">Sources</a>
         <a href="${{withPrefix('builders/index.html')}}">Builders</a>
@@ -2641,6 +2707,7 @@ These notes summarise what shaped the site. They avoid local absolute paths so t
 def site_map_doc():
     pages = "\n".join(f"- {label}: `{href}`" for _, href, label in SEQUENCE)
     builders = "\n".join(f"- {b['title']}: `builders/{b['id']}.html`" for b in BUILDERS)
+    outbound = "\n".join(f"- {name}: {url}" for name, url in PUBLIC_LINKS.items())
     return f"""\
 # Site Map
 
@@ -2651,6 +2718,10 @@ def site_map_doc():
 ## Builder Pages
 
 {builders}
+
+## Outbound Auraofintelligence Links
+
+{outbound}
 
 ## Shared Assets
 
@@ -2722,6 +2793,7 @@ def main():
     write("index.html", render_home())
     for page in STANDARD_PAGES:
         write(page["file"], render_standard_page(page))
+    write("site-map.html", render_site_map())
     write("builders/index.html", render_builder_index())
     for builder in BUILDERS:
         write(f"builders/{builder['id']}.html", render_builder_page(builder))

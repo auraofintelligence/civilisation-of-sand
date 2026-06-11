@@ -171,6 +171,11 @@ const SITE_MAP = {
       "slug": "sources",
       "href": "sources.html",
       "label": "Sources"
+    },
+    {
+      "slug": "site-map",
+      "href": "site-map.html",
+      "label": "Site Map"
     }
   ]
 };
@@ -219,6 +224,7 @@ function renderFooter() {
       </div>
       <div class="footer-links">
         <a href="${withPrefix('ecosystem-links.html')}">Ecosystem links</a>
+        <a href="${withPrefix('site-map.html')}">Site map</a>
         <a href="${withPrefix('boundaries.html')}">Boundaries</a>
         <a href="${withPrefix('sources.html')}">Sources</a>
         <a href="${withPrefix('builders/index.html')}">Builders</a>

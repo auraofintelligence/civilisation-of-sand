@@ -44,6 +44,7 @@ There is no build step. The files are plain HTML, CSS and JavaScript.
 - `ecosystem-links.html` - Ecosystem Links
 - `boundaries.html` - Boundaries
 - `sources.html` - Sources
+- `site-map.html` - Site Map
 
 ## Builders
 
