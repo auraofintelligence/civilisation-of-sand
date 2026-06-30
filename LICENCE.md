@@ -1,84 +1,65 @@
-# Civilisation of Sand Public Planning Licence
+# Strange But True Public Source Licence
 
-Copyright (c) Luke Hayes / Civilisation of Sand. All rights reserved except as allowed below.
+Copyright (c) 2026 Luke Nathan Hayes / Strange But True / Aura of Intelligence.
+All rights reserved except as allowed below.
 
-This is a plain-language stewardship licence for the Civilisation of Sand public planning repo. It is written for an exploratory story, simulation and builder workbench, not as a generic software product licence.
+This is a plain-language licence for civilisation-of-sand.
 
-## 1. What This Repo Is
+This is not an open-source licence. It is a public source licence: people can read, learn from and use the work personally, but commercial and corporate rights stay with Luke Nathan Hayes.
 
-This repository contains public planning material for Civilisation of Sand, including a static website, Markdown builders, source-note structures, scenario rooms, material-learning pages, ledger patterns, generated or AI-assisted images, design assets and related public orientation notes.
+## 1. What You Can Do
 
-Nothing in this repo should be treated as a finished engineering plan, mining proposal, public approval, cultural authority, legal advice, financial advice, safety advice, official event, partner commitment, production commitment or commercial offer unless explicitly stated by the appropriate people in a separate reviewed agreement.
+You may view, share, clone, study, reference and adapt this repo for personal, educational, artistic, research, community or other non-commercial use.
 
-## 2. Non-Commercial Public Use
+You may use a personal AI assistant to help read, explain or adapt the repo for those allowed non-commercial uses.
 
-You may view, share links to, clone, study, reference and adapt the planning structures in this repo for personal, community, educational, artistic, research, public-interest or other non-commercial purposes.
+If you use or adapt the work, give clear credit:
 
-This includes learning from the Markdown-first builder pattern, adapting the form structures for your own non-commercial planning, and using the repo as inspiration for public-interest story, civic, maker, material, film, resilience or education work.
+Based on civilisation-of-sand by Luke Nathan Hayes / Strange But True / Aura of Intelligence.
+Original project: https://github.com/auraofintelligence/civilisation-of-sand
+Used under the Strange But True Public Source Licence.
 
-When practical, please credit Civilisation of Sand and link back to the original project:
+## 2. What You Cannot Do Without Permission
 
-https://auraofintelligence.github.io/civilisation-of-sand/
+You may not use this repo, its code, ideas, text, designs, workflows, data structures, assets, names or close derivatives for commercial, corporate, institutional, government, startup, agency, client or employer purposes without written permission from Luke Nathan Hayes.
 
-## 3. Commercial Rights Reserved
+That means you may not:
 
-All commercial rights are reserved.
+- sell, monetise, repackage, licence, sponsor, advertise with or commercially distribute the work;
+- use it in paid products, SaaS tools, client work, consulting, courses, workshops, dashboards, templates or commercial infrastructure;
+- use it inside a company, agency, startup, institution, government body or funded commercial project;
+- use it for commercial AI training, datasets, embeddings, knowledge bases, agents, model products or evaluation systems;
+- remove attribution or present the work as your own;
+- use Strange But True, Aura of Intelligence, Luke Nathan Hayes, project names, screenshots, music, writing, images or brand material to imply endorsement, partnership or approval.
 
-You may not sell, monetise, repackage, licence, sponsor, advertise with, merchandise, commercially publish, commercially perform, commercially distribute, commercially train systems on, or commercially exploit the Civilisation of Sand material without written permission.
+## 3. Commercial Rights
 
-This includes, but is not limited to:
+All commercial rights are reserved to Luke Nathan Hayes.
 
-- the Civilisation of Sand name, premise, site identity and story-world
-- the subterranean city, Silica Citadel, Sandworm and related worldbuilding material
-- scenario-room, ledger, builder and source-trail structures when sold as a close derivative product
-- images, posters, visual style boards and generated or AI-assisted artwork
-- page copy, planning notes, templates, downloadable structures and public-facing narrative material
-- merch, paid downloads, clips, animations, films, games, books, courses, templates, consulting packages or services derived from this repo
+Commercial use requires written permission from Luke Nathan Hayes. Permission can be granted, denied, limited, priced or handled under a separate agreement.
 
-Commercial use requires written permission. To ask for permission, contact Luke via GitHub or through the Strange But True contact form:
+## 4. Your Own Outputs
 
-https://auraofintelligence.github.io/strange-but-true/contact.html
+If this repo lets you create your own notes, Markdown files, exports, maps, profiles, plans or other personal outputs, those outputs belong to you.
 
-## 4. Creative Works And Brand Assets
+You are responsible for what you put into the tool, what you export, and where you share it.
 
-The creative works in this repo remain copyright Luke Hayes / Civilisation of Sand unless stated otherwise.
+## 5. Third-Party Material
 
-You may not present the images, writing, planning drafts, brand assets, generated artwork or narrative material as your own.
+This licence only covers original material created by Luke Nathan Hayes / Strange But True / Aura of Intelligence.
 
-You may not upload, redistribute, scrape, package, mint, sell, train AI systems on, or use the creative works or brand assets in a way that competes with, impersonates or confuses the Civilisation of Sand project.
+Third-party libraries, fonts, APIs, platforms, services or embedded material keep their own licences.
 
-## 5. Code, Forms And Planning Structures
-
-The website code, builder forms and Markdown planning structures are shared so people can learn from the approach and adapt it for non-commercial creative, civic, educational or public-interest work.
-
-If you improve the public infrastructure, fix bugs, or develop useful patterns from it, please share useful notes, fixes or improvements back to the commons where reasonable.
-
-Do not sell this repo, its templates, its builder system, or close copies of its planning infrastructure as a standalone product.
-
-## 6. Culture, Country, Safety And Consent
-
-This repo does not grant cultural permission, land access, filming permission, data permission, engineering approval, environmental approval, mining permission, event approval, youth-process approval or public partner approval.
-
-Do not use this material to imply that QYAC, MMEICAC, Elders, Council, schools, businesses, sponsors, universities, agencies, community groups or local people endorse, host, approve or participate in your project unless they have explicitly agreed.
-
-If an idea touches cultural material, Country, youth, private information, health, safety, law, engineering, finance, mineral processing, waste, energy, public events or environmental risk, get the right human review before acting.
-
-## 7. Honest Provenance
-
-If you adapt non-commercial parts of this repo, keep the provenance clear.
-
-Do not remove attribution in a way that makes the work look like it originated elsewhere. Do not use the Civilisation of Sand name, screenshots, artwork, builder structures, planning material or related ecosystem labels to imply endorsement, partnership, sponsorship or approval without written permission.
-
-## 8. Harmful Or Deceptive Use
+## 6. No Harmful Or Misleading Use
 
 You may not use this repo or its material for deceptive, exploitative, aggressive, hateful, harassing, unsafe or harmful purposes.
 
-You may not use the material to mislead people about health, law, finance, safety, cultural authority, public events, emergencies, sponsors, partners, political positions, current events, environmental approvals, mining rights, engineering feasibility or community consent.
+You may not use it to mislead people about privacy, security, law, finance, health, public safety, governance, crypto, AI capability or current events.
 
-## 9. No Warranty
+## 7. No Warranty
 
 This repo is provided as-is.
 
-Luke Hayes and Civilisation of Sand make no warranties and accept no liability for how you choose to use, adapt, interpret or rely on this material.
+Luke Nathan Hayes / Strange But True / Aura of Intelligence make no warranties and accept no liability for how you use, adapt, interpret, deploy or rely on this material.
 
-Build wisely, keep the source trail honest, and let the right people say yes, no, not yet or not like that.
+Public prototypes are not finished legal, medical, financial, privacy, security, public-safety, governance, crypto, AI-governance or production infrastructure unless Luke Nathan Hayes explicitly says so in writing.
